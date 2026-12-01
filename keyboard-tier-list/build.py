@@ -132,11 +132,11 @@ B = {
                  dict(lay="tkl", case="#18181a", cap="#2b2b2e", mod="#232326", accent="#d0021b", glow=["#ff1f1f", "#b30000", "#ff1f1f"])),
     "hyperx":   ("HyperX", None, "Alloy Origins", "Solid once. Hasn’t changed in years.",
                  dict(lay="full", case="#1b1b1d", cap="#2c2c2f", mod="#262628", accent=None, glow=["#ff2b2b", "#ff6a6a", "#ff2b2b"])),
-    "msi":      ("MSI", None, "Vigor GK50", "Nobody buys MSI for the keyboard.",
+    "msi":      ("MSI", None, "Vigor GK30", "Nobody buys MSI for the keyboard.",
                  dict(lay="full", case="#1a1a1c", cap="#2b2b2e", mod="#232326", accent=None, glow=["#ff3030", "#bf5af2", "#0a84ff"])),
     "logitech": ("Logitech G", "logitech G", "G915 X", "Gorgeous low-profile. Wildly overpriced.",
                  dict(lay="tkl", case="#232326", cap="#2f2f33", mod="#2a2a2e", accent=None, low=True, glow=["#00b8ff", "#bf5af2", "#ff2d55"])),
-    "corsair":  ("Corsair", None, "K70 RGB Pro", "Built tough. iCUE software is pain.",
+    "corsair":  ("Corsair", None, "K70 PRO TKL", "Built tough. iCUE software is pain.",
                  dict(lay="full", case="#151517", cap="#29292c", mod="#222225", accent=None, glow=RGB)),
     "steelseries": ("SteelSeries", None, "Apex Pro TKL", "Adjustable switches, premium tax.",
                  dict(lay="tkl", case="#141416", cap="#28282b", mod="#202023", accent=None, glow=["#ff9f0a", "#ff2d55", "#bf5af2"])),
@@ -266,8 +266,8 @@ def card(id_, uid, crown=None):
 
 
 def cover():
-    left = keyboard_svg(lay="full", case="#d9dade", cap="#fbfbfd", mod="#f1f1f4", accent=None, low=True, uid="c1")
-    right = keyboard_svg(uid="c2", **B["wooting"][4])
+    left = visual("apple", "c1")
+    right = visual("wooting", "c2")
     body = f"""
     <div class="pills"><div class="pill">Keyboard Tier List</div><div class="pill ghost">2026</div></div>
     <div class="h" data-fit="230">KEYBOARD</div>
