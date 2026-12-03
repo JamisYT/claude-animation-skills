@@ -181,7 +181,7 @@ def visual(id_, uid):
 CSS = f"""
 @font-face {{ font-family: Display; font-weight: 900;
   src: local('Druk Wide Bold'), local('DrukWide-Bold'), local('Druk Wide Super'),
-       url(../fonts/DrukWide-Bold.woff2), url(../fonts/DrukWide-Bold.otf),
+       url(../fonts/DrukWide-Bold.ttf), url(../fonts/DrukWide-Bold.woff2), url(../fonts/DrukWide-Bold.otf),
        url(../fonts/archivo-wide-900.woff2) format('woff2'); }}
 @font-face {{ font-family: Body; font-weight: 800; src: url(../fonts/archivo-wide-800.woff2) format('woff2'); }}
 @font-face {{ font-family: Body; font-weight: 600; src: url(../fonts/archivo-wide-600.woff2) format('woff2'); }}
@@ -195,7 +195,7 @@ body {{ font-family: Body, sans-serif; color: #fff; position: relative; }}
   padding: 16px 32px 14px; border-radius: 999px; text-transform: uppercase; }}
 .pill.ghost {{ background: transparent; color: #fff; box-shadow: inset 0 0 0 3px rgba(255,255,255,.28); }}
 .h {{ font-family: Display, sans-serif; font-weight: 900; line-height: .86; text-transform: uppercase;
-  white-space: nowrap; letter-spacing: -.01em; }}
+  white-space: nowrap; letter-spacing: .005em; }}
 .o {{ color: {ORANGE}; }}
 .sub {{ font-weight: 600; font-size: 34px; color: rgba(255,255,255,.72); margin: 30px 0 42px; }}
 .cards {{ display: flex; flex-direction: column; gap: 22px; }}
@@ -205,7 +205,7 @@ body {{ font-family: Body, sans-serif; color: #fff; position: relative; }}
 .card .kb svg, .card .kb img {{ max-width: 100%; max-height: 100%; }}
 .card .info {{ flex: 1; display: flex; flex-direction: column; gap: 16px; min-width: 0; }}
 .tag {{ align-self: flex-start; background: {ORANGE}; color: {INK}; font-family: Display, sans-serif; font-weight: 900;
-  font-size: 26px; padding: 10px 20px 8px; border-radius: 999px; white-space: nowrap; text-transform: uppercase; max-width: 100%; overflow: hidden; }}
+  font-size: 22px; padding: 11px 18px 8px; border-radius: 999px; white-space: nowrap; text-transform: uppercase; max-width: 100%; overflow: hidden; }}
 .verdict {{ font-weight: 600; font-size: 25px; line-height: 1.28; color: #4a4a50; }}
 .mark {{ display: flex; align-items: center; gap: 12px; height: 46px; }}
 .logo-ico svg {{ height: 40px; width: 40px; display: block; }}
@@ -234,7 +234,7 @@ body {{ font-family: Body, sans-serif; color: #fff; position: relative; }}
 .row {{ display: flex; gap: 14px; height: 150px; }}
 .lbl {{ flex: 0 0 150px; border-radius: 26px; display: flex; align-items: center; justify-content: center;
   font-family: Display; font-weight: 900; font-size: 74px; color: {INK}; }}
-.lbl.trash {{ font-size: 28px; }}
+.lbl.trash {{ font-size: 21px; }}
 .chips {{ flex: 1; background: #fff; border-radius: 26px; display: flex; flex-wrap: wrap; align-content: center;
   gap: 14px 34px; padding: 18px 30px; color: {INK}; }}
 """
