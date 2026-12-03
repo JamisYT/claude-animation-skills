@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Display; font-weight: 900;
+  src: local('Druk Wide Bold'), local('DrukWide-Bold'), local('Druk Wide Super'),
+       url(../fonts/DrukWide-Bold.woff2), url(../fonts/DrukWide-Bold.otf),
+       url(../fonts/archivo-wide-900.woff2) format('woff2'); }
+@font-face { font-family: Body; font-weight: 800; src: url(../fonts/archivo-wide-800.woff2) format('woff2'); }
+@font-face { font-family: Body; font-weight: 600; src: url(../fonts/archivo-wide-600.woff2) format('woff2'); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; background: #2A2A2C; overflow: hidden; }
+body { font-family: Body, sans-serif; color: #fff; position: relative; }
+.wrap { position: absolute; left: 72px; right: 72px; top: 0; bottom: 0;
+  display: flex; flex-direction: column; justify-content: center; padding-bottom: 120px; }
+.pills { display: flex; gap: 16px; align-items: center; margin-bottom: 34px; }
+.pill { background: #FF6A13; color: #1E1E20; font-weight: 800; font-size: 30px; letter-spacing: .14em;
+  padding: 16px 32px 14px; border-radius: 999px; text-transform: uppercase; }
+.pill.ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 3px rgba(255,255,255,.28); }
+.h { font-family: Display, sans-serif; font-weight: 900; line-height: .86; text-transform: uppercase;
+  white-space: nowrap; letter-spacing: -.01em; }
+.o { color: #FF6A13; }
+.sub { font-weight: 600; font-size: 34px; color: rgba(255,255,255,.72); margin: 30px 0 42px; }
+.cards { display: flex; flex-direction: column; gap: 22px; }
+.card { background: #fff; border-radius: 34px; color: #1E1E20; display: flex; align-items: center;
+  padding: 26px 30px 26px 26px; gap: 22px; height: 290px; position: relative; }
+.card .kb { flex: 0 0 470px; height: 100%; display: flex; align-items: center; justify-content: center; }
+.card .kb svg, .card .kb img { max-width: 100%; max-height: 100%; }
+.card .info { flex: 1; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.tag { align-self: flex-start; background: #FF6A13; color: #1E1E20; font-family: Display, sans-serif; font-weight: 900;
+  font-size: 26px; padding: 10px 20px 8px; border-radius: 999px; white-space: nowrap; text-transform: uppercase; max-width: 100%; overflow: hidden; }
+.verdict { font-weight: 600; font-size: 25px; line-height: 1.28; color: #4a4a50; }
+.mark { display: flex; align-items: center; gap: 12px; height: 46px; }
+.logo-ico svg { height: 40px; width: 40px; display: block; }
+.mark-name { font-family: Display, sans-serif; font-weight: 900; font-size: 30px; text-transform: uppercase; white-space: nowrap; }
+.wordmark { font-family: Display, sans-serif; font-weight: 900; font-size: 34px; white-space: nowrap; }
+.mark.sm { height: 44px; gap: 10px; }
+.mark.sm .logo-ico svg { height: 36px; width: 36px; }
+.mark.sm .mark-name, .mark.sm .wordmark { font-size: 28px; }
+.s .card { height: 380px; }
+.s .card .kb { flex-basis: 500px; }
+.s .tag { font-size: 30px; }
+.s .verdict { font-size: 28px; }
+.crown { position: absolute; top: -18px; right: 26px; background: #1E1E20; color: #FF6A13;
+  font-family: Display; font-weight: 900; font-size: 24px; padding: 10px 18px 8px; border-radius: 999px;
+  box-shadow: 0 0 0 4px #FF6A13; }
+.swipe { position: absolute; left: 72px; bottom: 230px; font-weight: 800; font-size: 26px;
+  letter-spacing: .14em; color: rgba(255,255,255,.55); }
+.photo { object-fit: contain; }
+/* cover */
+.duo { display: flex; gap: 26px; margin-top: 48px; }
+.duo .card { flex: 1; flex-direction: column; height: 330px; padding: 26px; justify-content: center; }
+.duo .card .kb { flex: 1; width: 100%; }
+.duo .tag { position: absolute; left: 20px; bottom: 20px; font-size: 32px; padding: 12px 24px 10px; }
+/* final */
+.rows { display: flex; flex-direction: column; gap: 14px; margin-top: 40px; }
+.row { display: flex; gap: 14px; height: 150px; }
+.lbl { flex: 0 0 150px; border-radius: 26px; display: flex; align-items: center; justify-content: center;
+  font-family: Display; font-weight: 900; font-size: 74px; color: #1E1E20; }
+.lbl.trash { font-size: 28px; }
+.chips { flex: 1; background: #fff; border-radius: 26px; display: flex; flex-wrap: wrap; align-content: center;
+  gap: 14px 34px; padding: 18px 30px; color: #1E1E20; }
+
+.wrap { right: 110px; }  /* keep clear of TikTok's like/comment buttons */
+.scene { background: #fff; border-radius: 34px; height: 470px; margin-top: 46px; position: relative;
+  display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.scene svg { width: 100%; height: 100%; display: block; }
+.score { position: absolute; left: 24px; bottom: 24px; background: #FF6A13; color: #1E1E20;
+  font-family: Display; font-weight: 900; font-size: 54px; padding: 14px 30px 10px; border-radius: 999px; }
+.score small { font-size: 30px; }
+.crit { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 46px; }
+.crit div { background: #fff; color: #1E1E20; border-radius: 26px; height: 150px; padding: 24px 26px;
+  display: flex; flex-direction: column; justify-content: space-between; }
+.crit b { font-family: Display; font-weight: 900; font-size: 30px; text-transform: uppercase; }
+.crit span { align-self: flex-start; background: #FF6A13; font-family: Display; font-weight: 900;
+  font-size: 30px; padding: 8px 18px 6px; border-radius: 999px; }
+.arrow { font-family: Display; font-weight: 900; font-size: 34px; color: #FF6A13; margin-top: 40px;
+  letter-spacing: .06em; }
+</style></head><body><div class="wrap">
+    <div class="pills"><div class="pill">Setup Ratings</div><div class="pill ghost">Ep. 01</div></div>
+    <div class="h" data-fit="260">YOUR</div>
+    <div class="h o" data-fit="260" style="margin-top:18px">TURN</div>
+    <div class="sub" style="margin:34px 0 0">Rate mine out of 10 in the comments.<br>
+      Comment &ldquo;RATE MINE&rdquo; and your setup could be in Ep. 02.</div></div>
+<script>
+document.fonts.ready.then(() => {
+  const box = document.querySelector('.wrap').clientWidth;
+  document.querySelectorAll('[data-fit]').forEach(el => {
+    const max = +el.dataset.fit; let s = max; el.style.fontSize = s + 'px';
+    while (el.scrollWidth > box && s > 20) { s -= 2; el.style.fontSize = s + 'px'; }
+  });
+  document.body.dataset.ready = '1';
+});
+</script></body></html>
